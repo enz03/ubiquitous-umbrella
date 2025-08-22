@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "9b17e6924adaf90d",
+    "type": "split",
+    "children": [
+      {
+        "id": "ef80c80fa076cb10",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5b627cfbffa01552",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Desenvolvimento de Software/Estruturas de dados e Algoritmos/Algoritmos.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Algoritmos.excalidraw"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "36a29b6e512597e9",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "94f90a9c0865541f",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "19b0a30cf3060010",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "tag:#Estrutura-de-dados",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "0617237aae6bb584",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "05e7430bac955c74",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "80705abda5696537",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "cb4265253c4f6564",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Matemática Básica/Estruturas Lógicas/Estruturas lógicas.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "b47c7b02a118883b",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Desenvolvimento de Software/Estrutura de dados e Algoritmos.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "7c77a75f7d445401",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Desenvolvimento de Software/Estrutura de dados e Algoritmos.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      },
+      {
+        "id": "9706c21c01e33174",
+        "type": "leaf",
+        "state": {
+          "type": "review-queue-list-view",
+          "state": {},
+          "icon": "SpacedRepIcon",
+          "title": "Notes Review Queue"
+        }
+      },
+      {
+        "id": "b3aef9e30f6c8f1f",
+        "type": "leaf",
+        "state": {
+          "type": "git-view",
+          "state": {},
+          "icon": "git-pull-request",
+          "title": "Source Control"
+        }
+      }
+    ],
+    "currentTab": 4
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-spaced-repetition:Review flashcards": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "5b627cfbffa01552",
+  "lastOpenFiles": [
+    "Desenvolvimento de Software/Estruturas de dados e Algoritmos/Algoritmos.excalidraw.md",
+    "Desenvolvimento de Software/Estruturas de dados e Algoritmos/Estrutura de dados e Algoritmos.md",
+    "Desenvolvimento de Software/Estruturas de dados e Algoritmos/ED.excalidraw.md",
+    "Desenvolvimento de Software/Logica de programação/Logica de Programação.md",
+    "Banco de Dados/Modelagem logica/Modelagem lógica.md",
+    "Desenvolvimento de Software/Java-2/Java-2.md",
+    "Desenvolvimento de Software/Java-2/java-arch-2.PNG",
+    "Desenvolvimento de Software/Java-2/javaee-arquitetura.png",
+    "Desenvolvimento de Software/Java-2",
+    "Desenvolvimento de Software/Java/Java(1).md",
+    "Português/Classes-Formação-Estrutura-das-Palavras/Formação, Classe e Estrutura de Palavras.md",
+    "Matemática Básica/Equivalências Lógicas/Equivalências Lógicas.md",
+    "Banco de Dados/Conceitos Basicos e SGBD/Conceitos Básicos de Banco de Dados.md",
+    "Banco de Dados/Modelagem conceitual de dados/Modelagem Conceitual de dados.md",
+    "Matemática Básica/Estruturas Lógicas/proposicoes-compostas.PNG",
+    "Excalidraw/Drawing 2025-08-19 14.18.23.excalidraw.md",
+    "Conhecimentos bancários/Produtos e serviços financeiros - Operações de Crédito/Produtos e serviços financeiros - Operações de Crédito.md",
+    "Conhecimentos bancários/Produtos e serviços financeiros - Operações de Crédito",
+    "Excalidraw",
+    "Formação, Classe e Estrutura de Palavras.md",
+    "Matemática Básica/Estruturas Lógicas/Estruturas lógicas.md",
+    "Probabilidade e Estatística/Media;Mediana;Moda/Medidas de posição.md",
+    "Probabilidade e Estatística/Media;Mediana;Moda/moda_YESSSS_KING.png",
+    "Probabilidade e Estatística/Media;Mediana;Moda/moda-Pearson.png",
+    "Probabilidade e Estatística/Media;Mediana;Moda/moda-czube.png",
+    "Probabilidade e Estatística/Media;Mediana;Moda/moda-bruta.png",
+    "Probabilidade e Estatística/Media;Mediana;Moda/medidas-de-posicao.PNG",
+    "Probabilidade e Estatística/Media;Mediana;Moda/mediana-classes.png",
+    "Probabilidade e Estatística/Media;Mediana;Moda/detalhes-mediana.png",
+    "Conhecimentos bancários/Sistema Financeiro Nacional/Sistema Financeiro Nacional.md",
+    "Português/Classes-Formação-Estrutura-das-Palavras/Formação, Classe e Estrutura de Palavras(3).md",
+    "Desenvolvimento de Software/Java/Java(4).md",
+    "Português/Classes-Formação-Estrutura-das-Palavras/Formação, Classe e Estrutura de Palavras(4).md",
+    "Banco de Dados/Conceitos Basicos e SGBD/Drawing 2025-08-10 18.34.37.excalidraw.md",
+    "Matemática Básica/Estruturas Lógicas/Drawing 2025-08-10 09.35.42.excalidraw.md",
+    "Desenvolvimento de Software/DevOps/DevOps.md",
+    "Desenvolvimento de Software/DevOps/Drawing 2025-08-07 12.10.06.excalidraw (1).md",
+    "Conhecimentos bancários/Sistema Financeiro Nacional/SFN2.excalidraw.md",
+    "Conhecimentos bancários/Sistema Financeiro Nacional/Drawing 2025-08-02 22.30.55.excalidraw.md",
+    "Conhecimentos bancários/Sistema Financeiro Nacional",
+    "Desenvolvimento de Software/Estruturas de dados e Algoritmos/curso-258191-aula-01-b643-completo.pdf"
+  ]
+}
